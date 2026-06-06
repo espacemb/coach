@@ -220,19 +220,13 @@
     background: var(--blanc);
     padding: 3rem 2.5rem;
     position: relative;
-    transition: background .25s;
   }
-  .service-card:hover { background: var(--noir); }
-  .service-card:hover .service-title,
-  .service-card:hover .service-desc { color: var(--blanc); }
-  .service-card:hover .service-num { color: var(--accent); }
   .service-num {
     font-family: var(--display);
     font-size: 3rem;
     color: var(--gris-clair);
     line-height: 1;
     margin-bottom: 1.5rem;
-    transition: color .25s;
   }
   .service-icon { font-size: 2rem; margin-bottom: 1rem; }
   .service-title {
@@ -240,13 +234,11 @@
     font-size: 1.5rem;
     letter-spacing: 0.04em;
     margin-bottom: 1rem;
-    transition: color .25s;
   }
   .service-desc {
     font-size: 1rem;
     color: var(--gris);
     line-height: 1.7;
-    transition: color .25s;
   }
 
   /* ABOUT */
@@ -720,11 +712,11 @@
     }
     .hero-left {
       padding: 5rem 1.5rem 2.5rem !important;
-      order: 2;
+      order: 1;
     }
     .hero-right {
       min-height: 55vw;
-      order: 1;
+      order: 2;
     }
     .hero-badge { width: 72px; height: 72px; font-size: 0.6rem; bottom: 0.75rem; right: 0.75rem; }
     .hero-title { font-size: clamp(3rem, 12vw, 5rem); }
